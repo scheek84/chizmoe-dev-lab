@@ -1,0 +1,52 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+credentials.json
+secrets.json
+.secrets/
+secrets/
+
+# Personal runtime data and local databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm
+
+# JavaScript and Python development
+node_modules/
+dist/
+build/
+.next/
+coverage/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Swift / Xcode local state
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Local editor and OS files
+.DS_Store
+.AppleDouble
+.vscode/*.local.json
+.idea/workspace.xml
+*.log
+
+# Local development lab data and editor credentials
+data/
+.vscode/settings.json
