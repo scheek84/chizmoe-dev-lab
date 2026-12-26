@@ -1,8 +1,8 @@
-# chizmoe-dev-lab
-Coding lab
 # 🧪 Chizmoe's Dev Lab
 
-Welcome to your custom development environment — a full-featured dev container designed for Python, Node.js, AI tooling, Bash scripting, and GitHub integration. Perfect for everything from rock-polished web apps to deep AI experiments.
+This repository preserves an archived development-container experiment for Python, Node.js, AI tooling, Bash scripting, and GitHub integration.
+
+**Safety note:** The original four configuration files are packaged in `chizmoe-dev-lab.zip`, not installed as a runnable development environment. The archive uses Node.js 18, a privileged Docker service, an older extension configuration, and a setup command that can mask installation failures. Review and modernize the configuration before building it. Do not run it against sensitive files or a production system.
 
 ## ⚙️ What's Inside
 
@@ -16,32 +16,12 @@ Welcome to your custom development environment — a full-featured dev container
   - ChatGPT integration for real-time code help
 - **Auto-open Ports**: 8000, 3000, 5000
 
-## 🚀 How to Use
+## 🚀 Before using the archive
 
-### 📦 Option 1: GitHub Codespaces
-1. Create a new repo and upload the `.devcontainer/` folder.
-2. Click `Code > Codespaces > Create codespace on main`.
-3. Let it build and dive in!
-
-### 💻 Option 2: VS Code with Dev Containers
-1. Install [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
-2. Open folder in container (`F1 > Reopen in Container`).
-3. Start coding!
-
-## 🧠 AI Setup
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-npm install
-```
-
-Optional: add your OpenAI key to VS Code settings for ChatGPT integration:
-
-```json
-"chatgpt.tokenKey": "your-api-key-here"
-```
+1. Inspect the archived configuration files before extracting or running anything.
+2. Update dependencies and use a supported Node.js release; remove unnecessary privileged container access, Docker-in-Docker, extensions and mounts.
+3. Review the development container configuration and installation commands before enabling them. The archived setup has not been tested or security validated.
+4. Keep local credentials in an environment variable, a platform secret store, or an approved credential manager. Never put a real API key in version-controlled VS Code settings, a ZIP archive, or a repository commit.
 
 ## 🔗 GitHub Auth
 
